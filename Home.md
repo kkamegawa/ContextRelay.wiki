@@ -9,3 +9,9 @@ Implementation plans for this repository, organized by category. Each plan is re
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
 | [Add DOM/Webview Unit Testing Infrastructure](dom-webview-test-infrastructure) | 2026-08-15 | Issue #210 | [日本語](dom-webview-test-infrastructure_ja) |
+
+## Dependencies & Security
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](consolidated-dependabot-updates-2026-09_ja) |

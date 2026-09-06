@@ -9,3 +9,9 @@
 | 計画 | 日付 | 追跡 | English |
 |---|---|---|---|
 | [webview（DOM操作コード）のユニットテスト基盤を追加する](dom-webview-test-infrastructure_ja) | 2026-08-15 | Issue #210 | [English](dom-webview-test-infrastructure) |
+
+## 依存関係・セキュリティ
+
+| 計画 | 日付 | 追跡 | English |
+|---|---|---|---|
+| [Dependabot更新を24時間経過済みリリースへ統合する（2026-09）](consolidated-dependabot-updates-2026-09_ja) | 2026-09-07 | Issue #230 | [English](consolidated-dependabot-updates-2026-09) |
