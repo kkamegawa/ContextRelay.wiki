@@ -8,7 +8,7 @@
 
 | 計画 | 日付 | 追跡 | English |
 |---|---|---|---|
-| [webview（DOM操作コード）のユニットテスト基盤を追加する](dom-webview-test-infrastructure_ja) | 2026-08-15 | Issue #210 | [English](dom-webview-test-infrastructure) |
+| [webview（DOM操作コード）のユニットテスト基盤を追加する](dom-webview-test-infrastructure_ja) | 2026-09-14 | Issue #210 | [English](dom-webview-test-infrastructure) |
 
 ## 依存関係・セキュリティ
 
