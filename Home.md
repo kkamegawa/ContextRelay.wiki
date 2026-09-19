@@ -15,3 +15,9 @@ Implementation plans for this repository, organized by category. Each plan is re
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
 | [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](consolidated-dependabot-updates-2026-09_ja) |
+
+## Documentation & UX Text
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [Sync the README and the Panel Welcome Text with the `/ask` Grounding Behavior](ask-behavior-doc-sync) | 2026-09-19 | Issue #249 | [日本語](ask-behavior-doc-sync_ja) |

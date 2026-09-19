@@ -15,3 +15,9 @@
 | 計画 | 日付 | 追跡 | English |
 |---|---|---|---|
 | [Dependabot更新を24時間経過済みリリースへ統合する（2026-09）](consolidated-dependabot-updates-2026-09_ja) | 2026-09-07 | Issue #230 | [English](consolidated-dependabot-updates-2026-09) |
+
+## ドキュメント・UI文言
+
+| 計画 | 日付 | 追跡 | English |
+|---|---|---|---|
+| [READMEとパネルのウェルカム文言を`/ask`のグラウンディング挙動に合わせる](ask-behavior-doc-sync_ja) | 2026-09-19 | Issue #249 | [English](ask-behavior-doc-sync) |
