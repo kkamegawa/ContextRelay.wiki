@@ -14,6 +14,7 @@ Implementation plans for this repository, organized by category. Each plan is re
 
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
+| [Consolidate the Mocha 12 and VS Code Type Dependency Updates](dependabot-mocha-12-vscode-types) | 2026-09-21 | Issue #253 | [日本語](dependabot-mocha-12-vscode-types_ja) |
 | [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](consolidated-dependabot-updates-2026-09_ja) |
 
 ## Documentation & UX Text

@@ -14,6 +14,7 @@
 
 | 計画 | 日付 | 追跡 | English |
 |---|---|---|---|
+| [Mocha 12とVS Code型定義の依存関係更新を統合する](dependabot-mocha-12-vscode-types_ja) | 2026-09-21 | Issue #253 | [English](dependabot-mocha-12-vscode-types) |
 | [Dependabot更新を24時間経過済みリリースへ統合する（2026-09）](consolidated-dependabot-updates-2026-09_ja) | 2026-09-07 | Issue #230 | [English](consolidated-dependabot-updates-2026-09) |
 
 ## ドキュメント・UI文言
