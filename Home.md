@@ -1,6 +1,6 @@
 # ContextRelay — Wiki
 
-[日本語](Home_ja)
+[日本語](https://github.com/kkamegawa/ContextRelay/wiki/Home_ja)
 
 Implementation plans for this repository, organized by category. Each plan is reviewed and (when needed) corrected before implementation starts, and records the GitHub issue/sub-issues that track the work. A `_ja` suffix marks the Japanese translation of a page.
 
@@ -8,17 +8,23 @@ Implementation plans for this repository, organized by category. Each plan is re
 
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
-| [Add DOM/Webview Unit Testing Infrastructure](dom-webview-test-infrastructure) | 2026-09-14 | Issue #210 | [日本語](dom-webview-test-infrastructure_ja) |
+| [Add DOM/Webview Unit Testing Infrastructure](https://github.com/kkamegawa/ContextRelay/wiki/dom-webview-test-infrastructure) | 2026-09-14 | Issue #210 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/dom-webview-test-infrastructure_ja) |
 
 ## Dependencies & Security
 
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
-| [Consolidate the Mocha 12 and VS Code Type Dependency Updates](dependabot-mocha-12-vscode-types) | 2026-09-21 | Issue #253 | [日本語](dependabot-mocha-12-vscode-types_ja) |
-| [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](consolidated-dependabot-updates-2026-09_ja) |
+| [Consolidate the Mocha 12 and VS Code Type Dependency Updates](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types) | 2026-09-21 | Issue #253 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types_ja) |
+| [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09_ja) |
 
 ## Documentation & UX Text
 
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
-| [Sync the README and the Panel Welcome Text with the `/ask` Grounding Behavior](ask-behavior-doc-sync) | 2026-09-19 | Issue #249 | [日本語](ask-behavior-doc-sync_ja) |
+| [Sync the README and the Panel Welcome Text with the `/ask` Grounding Behavior](https://github.com/kkamegawa/ContextRelay/wiki/ask-behavior-doc-sync) | 2026-09-19 | Issue #249 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/ask-behavior-doc-sync_ja) |
+
+## Search Sources & Setup
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [SharePoint Embedded retrieval and standalone API setup](https://github.com/kkamegawa/ContextRelay/wiki/sharepoint-embedded-retrieval) | 2026-10-24 | [Issue #287](https://github.com/kkamegawa/ContextRelay/issues/287) | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/sharepoint-embedded-retrieval_ja) |
