@@ -16,6 +16,7 @@ Implementation plans for this repository, organized by category. Each plan is re
 |---|---|---|---|
 | [Consolidate the Mocha 12 and VS Code Type Dependency Updates](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types) | 2026-09-21 | Issue #253 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types_ja) |
 | [Consolidate Dependabot Updates on 24h-Eligible Releases (2026-09)](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09) | 2026-09-07 | Issue #230 | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09_ja) |
+| [Refresh Dependency Regression Baselines After Dependabot Updates](https://github.com/kkamegawa/ContextRelay/wiki/dependency-regression-baselines) | 2026-11-14 | [Issue #308](https://github.com/kkamegawa/ContextRelay/issues/308) | [日本語](https://github.com/kkamegawa/ContextRelay/wiki/dependency-regression-baselines_ja) |
 
 ## Documentation & UX Text
 
