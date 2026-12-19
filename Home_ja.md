@@ -17,6 +17,7 @@
 | [Mocha 12とVS Code型定義の依存関係更新を統合する](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types_ja) | 2026-09-21 | Issue #253 | [English](https://github.com/kkamegawa/ContextRelay/wiki/dependabot-mocha-12-vscode-types) |
 | [Dependabot更新を24時間経過済みリリースへ統合する（2026-09）](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09_ja) | 2026-09-07 | Issue #230 | [English](https://github.com/kkamegawa/ContextRelay/wiki/consolidated-dependabot-updates-2026-09) |
 | [Dependabot更新後の依存関係回帰テスト基準を更新する](https://github.com/kkamegawa/ContextRelay/wiki/dependency-regression-baselines_ja) | 2026-11-14 | [Issue #308](https://github.com/kkamegawa/ContextRelay/issues/308) | [English](https://github.com/kkamegawa/ContextRelay/wiki/dependency-regression-baselines) |
+| [VS Code の実行時下限とリリース用型定義を揃える](https://github.com/kkamegawa/ContextRelay/wiki/vscode-146-compatibility_ja) | 2026-12-19 | [Issue #341](https://github.com/kkamegawa/ContextRelay/issues/341) | [English](https://github.com/kkamegawa/ContextRelay/wiki/vscode-146-compatibility) |
 
 ## ドキュメント・UI文言
 
